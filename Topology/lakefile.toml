@@ -1,0 +1,18 @@
+name = "plateauTopology"
+defaultTargets = ["PlateauTopology"]
+
+[[require]]
+name = "HamSandwich"
+git = "https://github.com/akopjan/HamSandwich.git"
+rev = "76202dbbb6610ffcebbccfbf7a56f833a4c2a376"
+
+[[lean_lib]]
+name = "ScalarPrice"
+srcDir = ".."
+
+[[lean_lib]]
+name = "Paper"
+srcDir = ".."
+
+[[lean_lib]]
+name = "PlateauTopology"

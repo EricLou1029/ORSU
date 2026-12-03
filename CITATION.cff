@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite Optimal Recovery under Subspace Uncertainty when using this formalization."
+title: "Optimal Recovery under Subspace Uncertainty"
+type: software
+authors:
+  - family-names: Lou
+    given-names: Chengxiang
+preferred-citation:
+  type: unpublished
+  title: "Optimal Recovery under Subspace Uncertainty"
+  authors:
+    - family-names: Lou
+      given-names: Chengxiang

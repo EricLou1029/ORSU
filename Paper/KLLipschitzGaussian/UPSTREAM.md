@@ -1,0 +1,5 @@
+# Gaussian Lipschitz concentration
+
+The Lean files under `SLT` are the local import closure of `SLT.GaussianLipConcen` from Yuanhe Zhang, Jason D. Lee and Fanghui Liu's statistical learning theory project. The upstream release is `v4.32.0`, commit `482a1a56daf792b33afe8cf7f07f127dc0af8640`. The local copies qualify project imports with `Paper.KLLipschitzGaussian` and preserve the upstream mathematical declarations. The sources retain the copyright notices and Apache License 2.0. [Upstream source](https://github.com/YuanheZ/lean-stat-learning-theory/tree/482a1a56daf792b33afe8cf7f07f127dc0af8640) · [License](LICENSE-SLT.txt)
+
+The interface [KLLipschitzGaussian.lean](../KLLipschitzGaussian.lean) identifies the upstream product Gaussian with Mathlib's standard Gaussian and converts the one-sided tail to the confidence parameter used by the covariance analysis. The upstream theorem accepts arbitrary Lipschitz functions. Its proof passes from smooth functions to Lipschitz functions through Gaussian mollification.
